@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "id": "R01",
+      "title": "Congada do Rosário — fita de rolo",
+      "format": "reel",
+      "year": 1968,
+      "checksum": false,
+      "metadataFields": 5,
+      "copies": 1
+    },
+    {
+      "id": "R02",
+      "title": "Maracatu da Aurora — cassete",
+      "format": "cassette",
+      "year": 1982,
+      "checksum": false,
+      "metadataFields": 6,
+      "copies": 2
+    },
+    {
+      "id": "R03",
+      "title": "Moda de Viola — vinil",
+      "format": "vinyl",
+      "year": 1975,
+      "checksum": true,
+      "metadataFields": 8,
+      "copies": 3
+    },
+    {
+      "id": "R04",
+      "title": "Carimbó do Rio — digital",
+      "format": "digital",
+      "year": 2015,
+      "checksum": true,
+      "metadataFields": 8,
+      "copies": 4
+    },
+    {
+      "id": "R05",
+      "title": "Fandango Caiçara — cassete",
+      "format": "cassette",
+      "year": 1990,
+      "checksum": false,
+      "metadataFields": 4,
+      "copies": 1
+    },
+    {
+      "id": "R06",
+      "title": "Coco de Roda — rolo",
+      "format": "reel",
+      "year": 1959,
+      "checksum": false,
+      "metadataFields": 3,
+      "copies": 1
+    },
+    {
+      "id": "R07",
+      "title": "Xote da Feira — digital",
+      "format": "digital",
+      "year": 2020,
+      "checksum": true,
+      "metadataFields": 7,
+      "copies": 2
+    },
+    {
+      "id": "R08",
+      "title": "Modinha da Varanda — vinil",
+      "format": "vinyl",
+      "year": 1948,
+      "checksum": false,
+      "metadataFields": 6,
+      "copies": 2
+    }
+  ]
+}
